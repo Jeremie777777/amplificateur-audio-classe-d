@@ -61,7 +61,7 @@ Les images sélectionnées pour le portfolio sont dans [`Images/`](Images/).
 
 ![Signal analogique après amplification et signal numérique après comparateur](Images/signal-entree-et-sortie.jpg)
 
-![Signaux observés à la sortie du pont complet](Images/signaux-de-sortie-du-pont-complet.jpg)
+![Signaux de sortie du pont de commande avec temps mort](Images/signaux-sortie-pont-commande-mise-a-jour.jpg)
 
 ### Cartes et fabrication
 
