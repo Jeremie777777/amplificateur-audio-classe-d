@@ -1,0 +1,99 @@
+# Amplificateur audio classe D
+
+Conception individuelle et prototypage d’un amplificateur audio classe D. Le travail comprend l’étude du circuit, la conception de cartes sous KiCad, la fabrication de prototypes et l’observation de signaux à l’oscilloscope.
+
+> **État :** première version testée et ayant produit du son avec un haut-parleur ; deuxième version en cours de prototypage. La première version ne possède pas encore de protection contre les courts-circuits en sortie.
+
+## Fonctionnement
+
+Le circuit suit les étapes représentées dans le schéma et les captures d’essai :
+
+```mermaid
+flowchart LR
+    A[Entrée audio analogique] --> B[Amplification du signal<br/>LM386]
+    B --> C[Comparateur<br/>LM393]
+    C --> D[Génération des commandes complémentaires<br/>avec temps mort]
+    D --> E[Pilotes de grille<br/>IR2110S]
+    E --> F[Étage de puissance en pont complet<br/>MOSFET IRF3205 utilisés lors des essais]
+    F --> G[Sortie vers le haut-parleur]
+```
+
+1. Le signal audio analogique est amplifié. La capture « signal d’entrée et de sortie » identifie le signal analogique après amplification.
+2. Le comparateur convertit le signal observé en une commande logique. La même capture montre le signal numérique après le comparateur.
+3. Le circuit de commande produit des signaux complémentaires avec un temps mort afin de piloter les interrupteurs de puissance.
+4. Les pilotes IR2110S commandent les MOSFET de l’étage de puissance. Les MOSFET IRF3205 ont été utilisés pendant les essais, dans une configuration en pont complet.
+5. La commutation de l’étage de puissance fournit le signal de sortie destiné au haut-parleur.
+
+Les images d’oscilloscope documentent les signaux de commande et de sortie du pont. L’une d’elles affiche une fréquence d’environ **294,49 kHz** ; cette valeur est rapportée comme affichée par l’oscilloscope, sans en déduire une puissance audio ou un rendement. Le test avec haut-parleur a produit du son, mais aucune mesure audio chiffrée ni vidéo de ce test n’est fournie dans ce dépôt.
+
+## Versions du prototype
+
+### Version 1
+
+La première version a été fabriquée, assemblée et testée. Elle a produit du son avec un haut-parleur. Elle ne dispose pas encore de protection contre les courts-circuits en sortie. Les fichiers de conception disponibles sont rangés dans [`KiCad/Version_1/`](KiCad/Version_1/).
+
+### Version 2
+
+La deuxième version est en cours de prototypage. Son schéma, son routage et ses rendus 3D sont documentés dans les images et dans [`KiCad/Version_2/`](KiCad/Version_2/). Une capture présente une simulation de devis JLCPCB ; elle ne confirme pas qu’une commande a été passée ni qu’une carte a été reçue.
+
+## Réalisations
+
+- Conception individuelle des schémas et des circuits imprimés sous KiCad.
+- Routage et visualisation 3D des cartes.
+- Usinage et assemblage de prototypes.
+- Essais des signaux à l’oscilloscope.
+- Test audio avec un haut-parleur, rapporté par l’auteur.
+- Révision de la conception pour préparer une nouvelle version et ajouter les protections de sortie.
+
+## Composants visibles ou utilisés
+
+- **IRF3205 :** MOSFET utilisés lors des essais de l’étage de puissance.
+- **IR2110S :** pilotes de grille présents dans les fichiers de conception de l’étage de puissance.
+- **LM386, LM393, NE555P et UC3715 :** références visibles dans les schémas et la nomenclature des différentes étapes du projet.
+
+Les fichiers KiCad correspondent à plusieurs étapes de conception. Les références affichées dans une nomenclature ou un schéma ne signifient pas nécessairement que tous ces composants ont été montés ou testés sur la même version.
+
+## Galerie
+
+Les images sélectionnées pour le portfolio sont dans [`Images/`](Images/).
+
+### Signaux observés
+
+![Signal analogique après amplification et signal numérique après comparateur](Images/signal-entree-et-sortie.jpg)
+
+![Signaux observés à la sortie du pont complet](Images/signaux-de-sortie-du-pont-complet.jpg)
+
+### Cartes et fabrication
+
+![Prototype avec MOSFET et carte d’étage de puissance](Images/usinage-et-montage-etage-puissance.png)
+
+![Prototype assemblé](Images/prototype-assemble.jpg)
+
+![Routage de la carte de la version 2](Images/routage-carte-version-2.png)
+
+![Rendu 3D de la carte de la version 2](Images/vue-3d-carte-version-2.png)
+
+Les autres images montrent la première carte, les vues avant et arrière, des détails de fabrication et la configuration indicative du devis JLCPCB.
+
+## Fichiers KiCad
+
+Le dossier [`KiCad/`](KiCad/) contient les fichiers de conception disponibles :
+
+- `Version_1/` : schéma, circuit imprimé et projet de la première étape.
+- `Version_2/` : schéma, circuit imprimé et projet de la deuxième étape.
+- `Etage_puissance/Projet_Circuit/` : schéma et carte de l’étage de puissance.
+- `Etage_puissance/Routage_complet/` : autre routage de carte de puissance conservé dans le dossier de travail.
+- `Fabrication/` : fichier de panneau KiCad disponible.
+
+Les fichiers de préférences locales KiCad (`.kicad_prl`) ne sont pas inclus.
+
+## Prochaines étapes
+
+- Ajouter les protections contre les courts-circuits en sortie.
+- Finaliser et fabriquer la deuxième version du PCB.
+- Refaire les essais audio et documenter les conditions de test.
+- Mesurer les performances audio avant de publier des valeurs de puissance, de distorsion ou de rendement.
+
+## Album de photos et vidéos
+
+[Consulter l’album Google Photos du projet](https://photos.app.goo.gl/ZRUQXKDRbtAWHAbc6)
