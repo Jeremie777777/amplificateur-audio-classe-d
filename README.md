@@ -45,7 +45,7 @@ La deuxième version est en cours de prototypage. Son schéma, son routage et se
 - Test audio avec un haut-parleur, rapporté par l’auteur.
 - Révision de la conception pour préparer une nouvelle version et ajouter les protections de sortie.
 
-## Composants visibles ou utilisés
+## Composants visibles ou utilisés ##
 
 - **IRF3205 :** MOSFET utilisés lors des essais de l’étage de puissance.
 - **IR2110S :** pilotes de grille présents dans les fichiers de conception de l’étage de puissance.
