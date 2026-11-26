@@ -1,6 +1,6 @@
 # Amplificateur audio classe D
 
-Conception individuelle et prototypage d’un amplificateur audio classe D. Le travail comprend l’étude du circuit, la conception de cartes sous KiCad, la fabrication de prototypes et l’observation de signaux à l’oscilloscope.
+Ce dépôt montre la conception d'un prototypage d’ampli audio classe D. Le travail comprend l’étude du circuit (Je me suis inspiré de la vidéo de la chaîne youtube **Incroyables Expériences** https://youtu.be/bRGRYZX_AT4?si=Qdc0SaGipTobP7gY ), la conception de cartes sous KiCad, la fabrication de prototypes et l’observation de signaux à l’oscilloscope.
 
 > **État :** première version testée et ayant produit du son avec un haut-parleur ; deuxième version en cours de prototypage. La première version ne possède pas encore de protection contre les courts-circuits en sortie.
 
