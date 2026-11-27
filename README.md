@@ -47,14 +47,14 @@ La deuxième version aussi est testé et génère une plus meilleur qualité de 
 - Routage et visualisation 3D des cartes.
 - Usinage et assemblage de prototypes.
 - Essais des signaux à l’oscilloscope.
-- Test audio avec un haut-parleur, rapporté par l’auteur.
+- Test audio avec un haut-parleur.
 - Révision de la conception pour préparer une nouvelle version et ajouter les protections de sortie.
 
-## Composants visibles ou utilisés ##
+## Composants ##
 
 - **IRF3205 :** MOSFET utilisés lors des essais de l’étage de puissance.
-- **IR2110S :** pilotes de grille présents dans les fichiers de conception de l’étage de puissance.
-- **LM386, LM393, NE555P et UC3715 :** références visibles dans les schémas et la nomenclature des différentes étapes du projet.
+- **IR2110S :** pilotes de grille des MOSFETs Canal-N.
+- **LM386, LM393, NE555P et UC3715 :** traitement du signal audio.
 
 Les fichiers KiCad correspondent à plusieurs étapes de conception. Les références affichées dans une nomenclature ou un schéma ne signifient pas nécessairement que tous ces composants ont été montés ou testés sur la même version.
 
