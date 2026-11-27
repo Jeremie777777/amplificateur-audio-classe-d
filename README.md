@@ -70,7 +70,7 @@ Les images sélectionnées pour le portfolio sont dans [`Images/`](Images/).
 
 ![Schématique de la deuxième version](Images/schema-deuxieme-version.png)
 
-*Schématique de la deuxième version*
+*Schématique du circuit de commande de la deuxième version*
 
 ### Cartes et fabrication
 
