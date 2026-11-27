@@ -26,7 +26,8 @@ flowchart LR
 5. La commutation de l’étage de puissance fournit le signal de sortie destiné au haut-parleur.
 
 Les images d’oscilloscope documentent les signaux de commande et de sortie du pont. 
-## D'après mon expérience, il faut une bonne qualité de PCB avec Une bonne gestion des plans de masses (4 GND dans mon cas) pour les problèmes de CEM. (Un gros point de masse et une version miniaturisée est un meilleur compromis)
+
+## D'après mon expérience, un bon PCB avec gestion des plans de masses (4 GND dans mon cas) pour les problèmes de CEM est requis. (Un gros point de masse et une version miniaturisée est un meilleur compromis).
 
 ## Versions du prototype
 
