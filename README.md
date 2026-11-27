@@ -6,6 +6,7 @@ Ce dépôt montre la conception d'un prototypage d’ampli audio classe D. Le tr
 
 ## Fonctionnement
 
+Le montage est divisé en deux grand blocs. Nous avons le bloc de commande constitué essentiellement d'un amplificateur basic et d'un système de traitement analogique du signal (conversion du signal audio analogique en signal numérique par comparateur "lm393"). Un NE555 conventionnel comme vous le savez surement dans ce cas de figure crée le signal triangulaire. La fréquence de découpage est donnée par la formule du ne555 1.44/(C*(R1+2R2)). Pour mon exemple, j'ai essayé plusieurs fréquences en dessous de 300kHz.
 Le circuit suit les étapes représentées dans le schéma et les captures d’essai :
 
 ```mermaid
@@ -19,12 +20,13 @@ flowchart LR
 ```
 
 1. Le signal audio analogique est amplifié. La capture « signal d’entrée et de sortie » identifie le signal analogique après amplification.
-2. Le comparateur convertit le signal observé en une commande logique. La même capture montre le signal numérique après le comparateur.
-3. Le circuit de commande produit des signaux complémentaires avec un temps mort afin de piloter les interrupteurs de puissance.
+2. Le comparateur convertit le signal observé en MLI. La même capture montre le signal numérique après le comparateur.
+3. Le circuit de commande produit des signaux complémentaires avec un temps mort afin de piloter les interrupteurs de puissance. Deux signaux complémentaires on été générés par le UC3715 de Texa Instrument.
 4. Les pilotes IR2110S commandent les MOSFET de l’étage de puissance. Les MOSFET IRF3205 ont été utilisés pendant les essais, dans une configuration en pont complet.
 5. La commutation de l’étage de puissance fournit le signal de sortie destiné au haut-parleur.
 
-Les images d’oscilloscope documentent les signaux de commande et de sortie du pont. L’une d’elles affiche une fréquence d’environ **294,49 kHz** ; cette valeur est rapportée comme affichée par l’oscilloscope, sans en déduire une puissance audio ou un rendement. Le test avec haut-parleur a produit du son, mais aucune mesure audio chiffrée ni vidéo de ce test n’est fournie dans ce dépôt.
+Les images d’oscilloscope documentent les signaux de commande et de sortie du pont. 
+## D'après mon expérience, il faut une bonne qualité de PCB avec Une bonne gestion des plans de masses (4 GND dans mon cas) pour les problèmes de CEM. (Un gros point de masse et une version miniaturisée est un meilleur compromis)
 
 ## Versions du prototype
 
