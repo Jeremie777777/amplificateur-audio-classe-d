@@ -68,6 +68,10 @@ Les images sélectionnées pour le portfolio sont dans [`Images/`](Images/).
 
 ![Signaux de sortie du pont de commande avec temps mort](Images/signaux-sortie-pont-commande-mise-a-jour.jpg)
 
+![Schématique de la deuxième version](Images/schema-deuxieme-version.png)
+
+*Schématique de la deuxième version*
+
 ### Cartes et fabrication
 
 ![Prototype avec MOSFET et carte d’étage de puissance](Images/usinage-et-montage-etage-puissance.png)
