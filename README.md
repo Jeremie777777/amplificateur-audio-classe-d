@@ -1,6 +1,6 @@
 # Amplificateur audio classe D
 
-Ce dépôt montre la conception d'un prototypage d’ampli audio classe D. Le travail comprend l’étude du circuit (Je me suis inspiré de la vidéo de la chaîne youtube **Incroyables Expériences** https://youtu.be/bRGRYZX_AT4?si=Qdc0SaGipTobP7gY ), la conception de cartes sous KiCad, la fabrication de prototypes et l’observation de signaux à l’oscilloscope.
+Ce dépôt montre la conception d'un prototypage d’ampli audio classe D. Le travail comprend l’étude du circuit (Je me suis inspiré de la vidéo de la chaîne youtube  [**Incroyables Expériences**](https://youtu.be/bRGRYZX_AT4?si=Qdc0SaGipTobP7gY) ), la conception de cartes sous KiCad, la fabrication de prototypes et l’observation de signaux à l’oscilloscope.
 
 > **État :** première version testée et ayant produit du son avec un haut-parleur ; deuxième version en cours de prototypage. La première version ne possède pas encore de protection contre les courts-circuits en sortie.
 
@@ -83,7 +83,6 @@ Les limites rencontrées lors de la réalisation de ce projet est la sécurité.
 
 ![Rendu 3D de la carte de la version 2](Images/vue-3d-carte-version-2.png)
 
-Les autres images montrent la première carte, les vues avant et arrière, des détails de fabrication et la configuration indicative du devis JLCPCB.
 
 ## Fichiers KiCad
 
@@ -100,8 +99,8 @@ Les fichiers de préférences locales KiCad (`.kicad_prl`) ne sont pas inclus.
 ## Prochaines étapes
 
 - Ajouter les protections contre les courts-circuits en sortie.
-- Finaliser et fabriquer la deuxième version du PCB.
-- Refaire les essais audio et documenter les conditions de test.
+- Finaliser et fabriquer la dernière version du PCB.
+- Refaire les essais audio et documenter les conditions de test et les résultats.
 - Mesurer les performances audio avant de publier des valeurs de puissance, de distorsion ou de rendement.
 
 ## Album de photos et vidéos
