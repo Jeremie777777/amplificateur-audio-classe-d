@@ -37,7 +37,9 @@ La première version a été fabriquée, assemblée et testée. Elle a produit d
 
 ### Version 2
 
-La deuxième version est en cours de prototypage. Son schéma, son routage et ses rendus 3D sont documentés dans les images et dans [`KiCad/Version_2/`](KiCad/Version_2/). Une capture présente une simulation de devis JLCPCB ; elle ne confirme pas qu’une commande a été passée ni qu’une carte a été reçue.
+La deuxième version aussi est testé et génère une plus meilleur qualité de son. Son schéma, son routage et ses rendus 3D sont documentés dans les images et dans [`KiCad/Version_2/`](KiCad/Version_2/). Une capture présente une simulation de devis JLCPCB ; elle ne confirme pas qu’une commande a été passée ni qu’une carte a été reçue.
+
+### Une dernière version devra intégré une résistance shunt de mesure du courant du pont en H avec un etage d'amplification et de comparaison pour la protection de mes MOSFETs.
 
 ## Réalisations
 
