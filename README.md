@@ -80,7 +80,7 @@ Les images sélectionnées pour le portfolio sont dans [`Images/`](Images/).
 
 ## Prochaine étape
 
-Les limites rencontrées lors de la réalisation de ce projet est la sécurité. Un court-circuit en sortie grille immédiatement les deux MOSFET complémentaires. Pour cela un dispositif de sécurité sera inclus. Pour l'instant, j'ai fait une réplique miniaturisée de ce qui existait déjà.
+La limite rencontrée lors de la réalisation de ce projet est la sécurité. Un court-circuit en sortie grille immédiatement les deux MOSFET complémentaires. Pour cela un dispositif de sécurité sera inclus. Pour l'instant, j'ai fait une réplique miniaturisée de ce qui existait déjà.
 
 
 ![Routage de la carte de la version 2](Images/routage-carte-version-2.png)
